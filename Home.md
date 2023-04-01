@@ -43,9 +43,14 @@ The members of this struct are: </br>
 <h3>
 [W25QX_Init]()
 [W25Qx_Release_Power_Down]()
-[W25QX_Init]()
-[W25Qx_Release_Power_Down]()
-[W25QX_Init]()
-[W25Qx_Release_Power_Down]()
+[W25Qx_Write_Byte]()
+[W25Qx_Store_Last_Position]()
+[W25Qx_Read_Last_Write_Poisition]()
+[W25Qx_Chip_Erase]()
+[W25Qx_Block_Erase]()
+[W25Qx_Read_Byte]()
+[W25Qx_Write_Page]()
+[W25Qx_Read_Page]()
+[W25Qx_Fast_Read_Page]()
 </h3>
 
